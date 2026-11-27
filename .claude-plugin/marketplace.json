@@ -1,0 +1,13 @@
+{
+  "name": "cache-line",
+  "description": "cache-line: a Claude Code status line with the model, effort, context fill and prompt-cache countdown.",
+  "owner": {
+    "name": "mr-steveryan"
+  },
+  "plugins": [
+    {
+      "name": "cache-line",
+      "source": "./"
+    }
+  ]
+}
