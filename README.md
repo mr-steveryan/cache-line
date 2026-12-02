@@ -3,7 +3,7 @@
 A Claude Code mod that replaces the status line with one line:
 
 ```
-󰋙 Opus 5.5 (󰫄 medium)  󰫄 context: 34%                cache: warm (58m)
+󰝦 Opus 5.5 (󰫄 medium)  󰫄 context: 34%                cache: warm (58m)
 ```
 
 - **Model and effort**, in orange. The effort is the level your last request used, shown as a hexagon slice (low 1/6 to max 6/6). A change made with `/effort` shows from your next message.

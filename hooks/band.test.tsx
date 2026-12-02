@@ -71,7 +71,7 @@ const expectInfo = async (ui: any, glyphs = '') => {
   expect(cache?.text).toBe('cache: cold')
   expect(cache?.props.color).toBe(CYAN)
   const model = await ui.find({ type: 'Text', text: /Opus/ })
-  expect(model?.text).toBe('\u{F02D9} Opus 5.5 [1m]')
+  expect(model?.text).toBe('\u{F0766} Opus 5.5 [1m]')
   expect(model?.props.color).toBe(ORANGE)
 }
 
@@ -195,11 +195,11 @@ test('the model shows the effort the last main request sent, not a subagent', as
   await start($, on, 10)
   const ui = await $.ui.mount(statusLine)
   await ui.keepsBeneath()
-  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe('\u{F02D9} Opus 5.5 [1m]')
+  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe('\u{F0766} Opus 5.5 [1m]')
   for await (const _ of $.turn.step({ turnId: 't', index: 0, model: 'm', messageCount: 1, effort: 'high' }));
-  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe(`\u{F02D9} Opus 5.5 [1m] (${effortLabel('high')})`)
+  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe(`\u{F0766} Opus 5.5 [1m] (${effortLabel('high')})`)
   for await (const _ of $.turn.step({ turnId: 't', index: 1, model: 'm', messageCount: 1, effort: 'low', agentId: 'a1' }));
-  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe(`\u{F02D9} Opus 5.5 [1m] (${effortLabel('high')})`)
+  expect((await ui.find({ type: 'Text', text: /Opus/ }))?.text).toBe(`\u{F0766} Opus 5.5 [1m] (${effortLabel('high')})`)
   await ui.unmount()
 })
 

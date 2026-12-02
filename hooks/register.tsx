@@ -83,7 +83,8 @@ const info = async ($: EngineInterface, els: ElementTable, isTerminal: boolean, 
   return (
     <Box flexDirection="row" justifyContent="space-between" width={width}>
       <Box flexDirection="row" gap={2}>
-        <Text color={ORANGE}>{`󰋙 ${model}${level ? ` (${effortLabel(level)})` : ''}`}</Text>
+        {/* nf-md-circle_outline: its centre sits at the name's mid-height in Nerd Fonts, unlike ○ (U+25CB), which sits at x-height. */}
+        <Text color={ORANGE}>{`\u{F0766} ${model}${level ? ` (${effortLabel(level)})` : ''}`}</Text>
         {fill}
       </Box>
       <Text color={cache === 'cold' ? CYAN : ORANGE}>cache: {cache}</Text>
